@@ -616,7 +616,9 @@ section {
 
 a.pricing-card {
   text-decoration: none;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   cursor: pointer;
 }
 
@@ -688,7 +690,7 @@ a.pricing-card {
 
 .pricing-cta {
   display: inline-block;
-  margin-top: 12px;
+  margin-top: auto;
   padding: 8px 20px;
   background: var(--fire-coral);
   color: var(--white);
@@ -1285,7 +1287,6 @@ details p {
   box-shadow: var(--shadow-sm);
   transition: all var(--transition-normal);
   position: relative;
-  margin-top: 16px;
   display: flex;
   flex-direction: column;
 }
